@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="4b531d3a99364070b338c767bbe34be8" Name="Diagram1">
+        <EntityTypeShape EntityType="user46020Model.Categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Manufacturers" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.OrderDetails" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Orders" Width="1.5" PointX="3" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.PickupPoints" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Roles" Width="1.5" PointX="1.5" PointY="21.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Statuses" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Suppliers" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.UnitOfMeasurements" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="user46020Model.Users" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <AssociationConnector Association="user46020Model.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Products_Manufacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_OrderDetails_Orders1" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_OrderDetails_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Orders_PickupPoints1" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Orders_Statuses1" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Orders_Users1" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Products_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Products_UnitOfMeasurements" ManuallyRouted="false" />
+        <AssociationConnector Association="user46020Model.FK_Users_Roles1" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
